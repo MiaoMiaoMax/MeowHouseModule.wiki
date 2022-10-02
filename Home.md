@@ -2,6 +2,12 @@
 > :wave: Welcome to the MeowHouseModule wiki!  
 > :memo: Only Chinese versions available. (This sentence is machine-translated)
 
+> 本作品采用知识共享署名-非商业性-相同方式共享 4.0 国际许可协议进行许可。  
+> 要查看此许可证的副本，请访问 https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh
+>
+> This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.  
+> To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/4.0/
+
 > ## 关于这个模块
 > 本模块服务于[MeowHouse](https://github.com/MiaoMiaoMax/MeowHouse)(喵喵屋)
 >
@@ -16,12 +22,6 @@
 > * 活塞推拉方块过滤(防“刷沙机”等)
 >
 > *萌新造的破轮子(*
-
-> 本作品采用知识共享署名-非商业性-相同方式共享 4.0 国际许可协议进行许可。  
-> 要查看此许可证的副本，请访问 https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh
->
-> This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.  
-> To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/4.0/
 
 ## 食用方法
 [点击前往](https://github.com/MiaoMiaoMax/MeowHouseModule/wiki/%E9%A3%9F%E7%94%A8%E6%96%B9%E6%B3%95)此词条
