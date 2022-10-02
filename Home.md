@@ -24,5 +24,5 @@
 > *萌新造的破轮子(*
 
 ## 食用方法
-[点击前往](https://github.com/MiaoMiaoMax/MeowHouseModule/wiki/%E9%A3%9F%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6)此词条
+[点击前往](./食用说明书)此词条
 > 温馨提醒：你看到右边这一栏有一个Pages了吗，点开他将打开此Wiki的大门（
