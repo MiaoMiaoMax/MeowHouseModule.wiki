@@ -1,6 +1,6 @@
 # MeowHouseModule
-> Welcome to the MeowHouseModule wiki!  
-> Only Chinese versions available. (This sentence is machine-translated)
+> :wave: Welcome to the MeowHouseModule wiki!  
+> :memo: Only Chinese versions available. (This sentence is machine-translated)
 
 > ## 关于这个模块
 > 本模块服务于[MeowHouse](https://github.com/MiaoMiaoMax/MeowHouse)(喵喵屋)
@@ -67,7 +67,7 @@ const events2 = () => [
     [dfksjE_zombieSiege, 3]/* 僵尸围岛 */
 ]
 ```
-```javascript
+```js
 const dfksjE_zombieSiege = (m2, queryNoThis) => {
     queryNoThis.runCommand(`say @${m2.player.name},僵尸围岛`);
     for (let i = 0; i < 10; i++) {
@@ -84,16 +84,16 @@ const dfksjE_zombieSiege = (m2, queryNoThis) => {
 > 未完待续。。。
 
 #### 2. [chests.js](scripts/lib/meow/chests.js) 宝箱随机池
-```javascript
+```js
 const chests1 = () => [
-    /* [随机权重, ["物品", 占用格数(可getRndInteger获得随机数), 每格最大数量, 特殊值, 每格最小数量(省略=默认1)], ...[第n个物品(n<28)]] */
+    /* [随机权重, ["物品", 占用格数(可getRndInteger获得随机数), 每格最大数量, 特殊值, 每格最小数量(省略=默认1)], ...[第n个物品]] */
     [1, ["minecraft:apple", methods.getRndInteger(8, 10), 5, 0], ["minecraft:golden_apple", methods.getRndInteger(2, 5), 5, 0]]
 ]
 ```
 以上为 [chests.js](scripts/lib/meow/chests.js) 宝箱随机池 的部分代码摘要。
 
 其中 `chests1` 是一个池，`chests2` `chests3` 同理，他们都是独立，互不干扰的。
-```javascript
+```js
 const chests1 = () => [
     随机项1,
     随机项2,
@@ -108,8 +108,8 @@ const chests1 = () => [
 `chests3` 指普通宝箱随机池
 
 在上面的代码摘要可以看到，随机项：
-```javascript
-/* [随机权重, ["物品", 占用格数(可getRndInteger获得随机数), 每格最大数量, 特殊值, 每格最小数量(省略=默认1)], ...[第n个物品(n<28)]] */
+```js
+/* [随机权重, ["物品", 占用格数(可getRndInteger获得随机数), 每格最大数量, 特殊值, 每格最小数量(省略=默认1)], ...[第n个物品]] */
 [1, ["minecraft:apple", methods.getRndInteger(8, 10), 5, 0], ["minecraft:golden_apple", methods.getRndInteger(2, 5), 5, 0]]
 ```
 > `/* 这是注释 */` 不是一个随机项 awa
@@ -134,14 +134,14 @@ const chests1 = () => [
 
 * 每格最小数量，字面意思，每格该物品的最小数量。  
 此参数不是必须的，可不填，默认值为1。
-> #### 规范
+> ##### 规范
 > 每个参数之间要用`,`(英文逗号)隔开，这是必须的。  
 > 后面跟着的空格，是书写规范，非必须，  
 > 但让我们的代码-随机池可读性更高。(即看着舒服)  
 > 方便日后维护，提高效率。
 >
 > 例如：`[参数1, 参数2, 参数3]` 或者适当添加换行与缩进：
-> ```javascript
+> ```js
 > [
 >   参数1,
 >   参数2,
@@ -153,11 +153,11 @@ const chests1 = () => [
 
 例如：
 * 在现有的某一项进行修改，原：
-  ```javascript
+  ```js
   [1, ["minecraft:apple", methods.getRndInteger(8, 10), 5, 0], ["minecraft:golden_apple", methods.getRndInteger(2, 5), 5, 0]]
   ```
   为了演示，我们给他适当添加换行与缩进：
-  ```javascript
+  ```js
   [
       1, 
       ["minecraft:apple", methods.getRndInteger(8, 10), 5, 0],
@@ -167,28 +167,52 @@ const chests1 = () => [
   > 温馨提示：这样也是可以运行的，是有效的，前提是[规范](#规范)没有错。
 
   给苹果 `minecraft:apple` 定义每格最小数量为 2：
-  ```javascript
+  ```js
   [
       1, 
-      ["minecraft:apple", methods.getRndInteger(8, 10), 5, 0, 2 \* 最小格数 *\],
+      ["minecraft:apple", methods.getRndInteger(8, 10), 5, 0, 2 /* 最小格数 */],
       ["minecraft:golden_apple", methods.getRndInteger(2, 5), 5, 0]
   ]
   ```
   之后把苹果从8到10之间的随机占用格数，改成9到11之间的随机占用格数：
-  ```javascript
+  ```js
   [
       1, 
-      ["minecraft:apple", methods.getRndInteger(9, 11) \* 占用格数 *\, 5, 0, 2],
+      ["minecraft:apple", methods.getRndInteger(9, 11) /* 占用格数 */, 5, 0, 2],
       ["minecraft:golden_apple", methods.getRndInteger(2, 5), 5, 0]
   ]
   ```
   之后把金苹果 `minecraft:golden_apple` 的占用格数改成 1：
-  ```javascript
+  ```js
   [
       1, 
       ["minecraft:apple", methods.getRndInteger(9, 11), 5, 0, 2],
-      ["minecraft:golden_apple", 1 \* 占用格数 *\, 5, 0]
+      ["minecraft:golden_apple", 1 /* 占用格数 */, 5, 0]
   ]
   ```
-
+  添加附魔金苹果 `minecraft:enchanted_golden_apple`，  
+  并定义占用一个格子，每格最小为0个，最大为1个：
+  ```js
+  [
+      1, 
+      ["minecraft:apple", methods.getRndInteger(9, 11), 5, 0, 2],
+      ["minecraft:golden_apple", 1, 5, 0], // 不要忘记","(英文逗号)
+      ["minecraft:enchanted_golden_apple", 1, 1, 0, 0] // 添加的附魔金苹果
+  ]
+  ```
+  > ##### 关于 “占用格数的随机数” 与 “每格最小最大数产生的随机数”
+  > 当然只要你愿意，双重随机也不是不行。  
+  > 非必须，不建议这样，毕竟即使是0.001s的性能开销，也是浪费了性能。  
+  > 当然，你无所谓的话。。。那就无所谓吧。谁。谁要管你（气嘟嘟 o(≧口≦)o
+  > 
+  > 双重随机的妙用：
+  > ```js
+  > ["minecraft:apple", methods.getRndInteger(0, 1), 1, 0, 0]
+  > ```
+  > 如上例子，这个苹果将更难于被生成：
+  > * 初始化 ——————————> 生成概率 = 100% ——> 100%
+  > * 占用格数为0至1的随机数 ——> 生成概率 * 50% ———> 50%
+  > * 每格最小为0，最大为1 ———> 生成概率 * 50% ———> 25%
+  > * 结果：生成概率 = 25%
+  
 > 未完待续。。。
