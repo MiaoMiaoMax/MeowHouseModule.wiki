@@ -62,12 +62,12 @@
 好，让我们开始自定义吧 awa
 
 #### 1. [events.js](./scripts/lib/meow/events.js) 事件随机池
-```
+```javascript
 const events2 = () => [
     [dfksjE_zombieSiege, 3]/* 僵尸围岛 */
 ]
 ```
-```
+```javascript
 const dfksjE_zombieSiege = (m2, queryNoThis) => {
     queryNoThis.runCommand(`say @${m2.player.name},僵尸围岛`);
     for (let i = 0; i < 10; i++) {
@@ -84,7 +84,7 @@ const dfksjE_zombieSiege = (m2, queryNoThis) => {
 > 未完待续。。。
 
 #### 2. [chests.js](scripts/lib/meow/chests.js) 宝箱随机池
-```
+```javascript
 const chests1 = () => [
     /* [随机权重, ["物品", 占用格数(可getRndInteger获得随机数), 每格最大数量, 特殊值, 每格最小数量(省略=默认1)], ...[第n个物品(n<28)]] */
     [1, ["minecraft:apple", methods.getRndInteger(8, 10), 5, 0], ["minecraft:golden_apple", methods.getRndInteger(2, 5), 5, 0]]
@@ -93,7 +93,7 @@ const chests1 = () => [
 以上为 [chests.js](scripts/lib/meow/chests.js) 宝箱随机池 的部分代码摘要。
 
 其中 `chests1` 是一个池，`chests2` `chests3` 同理，他们都是独立，互不干扰的。
-```
+```javascript
 const chests1 = () => [
     随机项1,
     随机项2,
@@ -108,7 +108,7 @@ const chests1 = () => [
 `chests3` 指普通宝箱随机池
 
 在上面的代码摘要可以看到，随机项：
-```
+```javascript
 /* [随机权重, ["物品", 占用格数(可getRndInteger获得随机数), 每格最大数量, 特殊值, 每格最小数量(省略=默认1)], ...[第n个物品(n<28)]] */
 [1, ["minecraft:apple", methods.getRndInteger(8, 10), 5, 0], ["minecraft:golden_apple", methods.getRndInteger(2, 5), 5, 0]]
 ```
@@ -141,7 +141,7 @@ const chests1 = () => [
 > 方便日后维护，提高效率。
 >
 > 例如：`[参数1, 参数2, 参数3]` 或者适当添加换行与缩进：
-> ```
+> ```javascript
 > [
 >   参数1,
 >   参数2,
@@ -153,11 +153,11 @@ const chests1 = () => [
 
 例如：
 * 在现有的某一项进行修改，原：
-  ```
+  ```javascript
   [1, ["minecraft:apple", methods.getRndInteger(8, 10), 5, 0], ["minecraft:golden_apple", methods.getRndInteger(2, 5), 5, 0]]
   ```
   为了演示，我们给他适当添加换行与缩进：
-  ```
+  ```javascript
   [
       1, 
       ["minecraft:apple", methods.getRndInteger(8, 10), 5, 0],
@@ -167,7 +167,7 @@ const chests1 = () => [
   > 温馨提示：这样也是可以运行的，是有效的，前提是[规范](#规范)没有错。
 
   给苹果 `minecraft:apple` 定义每格最小数量为 2：
-  ```
+  ```javascript
   [
       1, 
       ["minecraft:apple", methods.getRndInteger(8, 10), 5, 0, 2 \* 最小格数 *\],
@@ -175,7 +175,7 @@ const chests1 = () => [
   ]
   ```
   之后把苹果从8到10之间的随机占用格数，改成9到11之间的随机占用格数：
-  ```
+  ```javascript
   [
       1, 
       ["minecraft:apple", methods.getRndInteger(9, 11) \* 占用格数 *\, 5, 0, 2],
@@ -183,7 +183,7 @@ const chests1 = () => [
   ]
   ```
   之后把金苹果 `minecraft:golden_apple` 的占用格数改成 1：
-  ```
+  ```javascript
   [
       1, 
       ["minecraft:apple", methods.getRndInteger(9, 11), 5, 0, 2],
