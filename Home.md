@@ -23,12 +23,12 @@
 > This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.  
 > To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/4.0/
 ## 食用方法
-> #### 食用前提
+> ### 食用前提
 > * 前置addon [[MeowHouse](https://github.com/MiaoMiaoMax/MeowHouse)(喵喵屋)] 是不可或缺的
 > * 游戏版本：1.19.30（Bedrock）
 > * 游戏存档需要开实验玩法（应用测试框架，等）
 
-> #### 关于存档的作弊选项
+> ### 关于存档的作弊选项
 >
 > 游戏存档的作弊选项可以不开，但在应用了行为包的存档，  
 > 成就已是被禁用，无法获得成就，而本模块是行为包。  
