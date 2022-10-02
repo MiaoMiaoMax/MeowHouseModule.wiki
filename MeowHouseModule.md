@@ -1,4 +1,3 @@
-# MeowHouseModule
 > :wave: Welcome to the MeowHouseModule wiki!  
 > :memo: Only Chinese versions available. (This sentence is machine-translated)
 
