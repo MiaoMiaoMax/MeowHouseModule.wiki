@@ -23,5 +23,6 @@
 > This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.  
 > To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/4.0/
 
-## 食用方法[点击前往](https://github.com/MiaoMiaoMax/MeowHouseModule/wiki/%E9%A3%9F%E7%94%A8%E6%96%B9%E6%B3%95)
+## 食用方法
+[点击前往](https://github.com/MiaoMiaoMax/MeowHouseModule/wiki/%E9%A3%9F%E7%94%A8%E6%96%B9%E6%B3%95)此词条
 > 温馨提醒：你看到右边这一栏有一个Pages了吗，点开他将打开此Wiki的大门（
