@@ -1,6 +1,7 @@
 # MeowHouseModule
 > Welcome to the MeowHouseModule wiki!  
 > Only Chinese versions available. (This sentence is machine-translated)
+
 > ## 关于这个模块
 > 本模块服务于[MeowHouse](https://github.com/MiaoMiaoMax/MeowHouse)(喵喵屋)
 >
